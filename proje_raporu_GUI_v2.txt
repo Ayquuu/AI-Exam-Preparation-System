@@ -1,0 +1,47 @@
+AKILLI VİZE-FİNAL HAZIRLIK YÖNETİM SİSTEMİ v2
+Gelişmiş GUI/HUD Proje Raporu
+
+1. Projenin Amacı
+Bu proje, öğrencilerin vize ve final sınavlarına daha verimli hazırlanmasına yardımcı olan pencereli bir sınav hazırlık ve karar destek sistemidir. Sistem sadece konu kaydı tutmaz; öğrencinin kalan süresine, hedef notuna, mevcut seviyesine, sınav türüne, konu zorluğuna ve konu önemine göre analiz yapar.
+
+2. Geliştirilen Ana Özellikler
+- Kullanıcı adı ve şifre ile giriş sistemi
+- Öğrenci bilgisi kaydetme
+- Ders ekleme
+- Sınava kalan gün ve günlük çalışma süresi belirleme
+- Hedef not girme
+- Mevcut seviye belirleme
+- Sınav türü seçme
+- Konu ekleme
+- Konu zorluğu ve önem seviyesi belirleme
+- Konuyu tamamlandı olarak işaretleme
+- Akıllı çalışma planı oluşturma
+- AI Koç tavsiyesi
+- Bugünün çalışma planını oluşturma
+- Risk analizi
+- İlerleme yüzdesi hesaplama
+- Verileri JSON dosyasına kaydetme ve yükleme
+
+3. AI Mantığı
+Projede gerçek bir internet tabanlı yapay zeka API'si kullanılmamıştır. Bunun yerine kural tabanlı AI mantığı geliştirilmiştir. Sistem; toplam çalışma kapasitesi, konu zorlukları, konu önemleri, hedef not, mevcut seviye ve ilerleme yüzdesini analiz ederek öğrenciye farklı sonuçlar üretir.
+
+Örneğin:
+- Sınava az gün kaldıysa daha kısa ve öncelikli plan verir.
+- Hedef not yüksekse daha fazla soru çözümü ve hata analizi önerir.
+- Sınav türü kodlama ise uygulamalı kod yazma tavsiyesi verir.
+- Moral veya odak düşükse kısa çalışma blokları önerir.
+- Risk yüksekse en önemli konulara odaklanmayı önerir.
+
+4. Kullanılan Programlama Yapıları
+- Sınıf yapısı
+- Fonksiyonlar
+- Liste ve sözlük yapıları
+- Koşul ifadeleri
+- Döngüler
+- Dosya işlemleri
+- JSON veri saklama
+- Tkinter GUI bileşenleri
+- Kullanıcı giriş kontrolü
+
+5. Sonuç
+Bu proje, öğrenciler için gerçek hayatta kullanılabilecek bir sınav hazırlık asistanıdır. Klasik bir hesaplama programından farklı olarak analiz, risk değerlendirmesi ve kişiselleştirilmiş çalışma önerileri sunar.

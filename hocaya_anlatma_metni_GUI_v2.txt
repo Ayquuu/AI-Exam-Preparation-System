@@ -1,0 +1,13 @@
+HOCAYA ANLATMA METNİ - v2
+
+Bu projemin adı Akıllı Vize-Final Hazırlık Yönetim Sistemi v2.
+
+Projede öğrencilerin sınavlara daha planlı hazırlanması için pencereli bir arayüz geliştirdim. Sistemde önce kullanıcı adı ve şifreyle giriş yapılıyor. Daha sonra öğrenci bilgisi, dersler, sınava kalan gün, günlük çalışma süresi, hedef not, mevcut seviye ve sınav türü girilebiliyor.
+
+Derslere konular ekleniyor. Her konu için zorluk seviyesi ve önem seviyesi belirleniyor. Sistem bu bilgileri kullanarak çalışma planı oluşturuyor.
+
+Bu versiyonda AI Koç bölümü geliştirdim. Program, öğrencinin kalan süresini, hedef notunu, ilerleme yüzdesini, sınav türünü, moral ve odak durumunu analiz ederek kişisel tavsiyeler veriyor. Ayrıca risk analizi yaparak öğrencinin sınava ne kadar hazır olduğunu puanlıyor.
+
+Örneğin sınav türü kodlama seçilirse sistem öğrenciye okuyarak değil, kod yazarak çalışmasını öneriyor. Hedef not yüksekse sadece konu bitirmek yerine soru çözümü ve hata analizi öneriyor. Odak düşükse kısa çalışma blokları öneriyor.
+
+Projede Python, Tkinter, fonksiyonlar, sınıf yapısı, liste ve sözlük yapıları, koşul ifadeleri, döngüler ve JSON dosya işlemleri kullandım. Bu proje öğrencilerin gerçek hayatta kullanabileceği bir çalışma takip ve karar destek sistemidir.
